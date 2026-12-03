@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Emanuel | Portfólio</title>
+<meta name="description" content="João Emanuel Bueno: estudante de Ciência da Computação, sites simples, suporte de TI e redes.">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--line:#334155}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:72px 0 48px;border-bottom:1px solid var(--line)}
+h1{font-size:2.4rem;line-height:1.2}
+.role{color:var(--accent);font-weight:600;margin:8px 0 16px}
+.lead{color:var(--muted);max-width:640px}
+.btns{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);text-decoration:none;font-weight:600}
+.btn.main{background:var(--accent);color:var(--bg)}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.5rem;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+.tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.8rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.card a.link{display:inline-block;margin-top:12px;font-size:.9rem}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:600px){h1{font-size:1.9rem}header{padding:48px 0 32px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<h1>João Emanuel Bueno</h1>
+<p class="role">Sites simples · Suporte de TI · Redes</p>
+<p class="lead">Estudante de Ciência da Computação na UNIP e técnico em Redes de Computadores pela FIEB, em São Paulo. Já trabalhei com NOC e redes na Telium Networks e com suporte e manutenção de computadores. Hoje faço sites simples e estudo desenvolvimento back-end e dados.</p>
+<div class="btns">
+<a class="btn main" href="#contato">Fale comigo</a>
+<a class="btn" href="https://github.com/JoaoBueno11-de">Meu GitHub</a>
+</div>
+</div>
+</header>
+
+<section id="servicos">
+<div class="wrap">
+<h2>O que eu faço</h2>
+<div class="grid">
+<div class="card"><h3>Sites e landing pages</h3><p>Páginas de apresentação para pequenos negócios e profissionais, adaptadas para celular, feitas com HTML e CSS.</p></div>
+<div class="card"><h3>Redes e Wi-Fi</h3><p>Configuração de roteadores e redes domésticas ou de pequenos escritórios, e diagnóstico de problemas de conexão.</p></div>
+<div class="card"><h3>Suporte e manutenção</h3><p>Formatação, instalação de sistemas Windows e Linux, diagnóstico e troca de peças de computadores e notebooks.</p></div>
+</div>
+</div>
+</section>
+
+<section id="projetos">
+<div class="wrap">
+<h2>Projetos</h2>
+<div class="grid">
+<div class="card"><h3>IA Trade</h3><p>Projeto pessoal de machine learning que tenta prever a direção do preço do Bitcoin com dados públicos, só em simulação. Construído com ajuda de assistentes de IA; estou estudando cada parte do código.</p><div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">scikit-learn</span><span class="tag">SQLite</span></div><a class="link" href="https://github.com/JoaoBueno11-de/IA-TRADE">Ver no GitHub →</a></div>
+<div class="card"><h3>Análise de algoritmos de ordenação</h3><p>Trabalho em grupo da faculdade: compara Insertion, Merge, Quick e Heap Sort em até 150 mil registros, com interface gráfica para Windows.</p><div class="tags"><span class="tag">C</span><span class="tag">Win32</span><span class="tag">CSV</span></div><a class="link" href="https://github.com/JoaoBueno11-de/APS2026-2">Ver no GitHub →</a></div>
+<div class="card"><h3>Aventura RPG</h3><p>Trabalho em grupo da faculdade: jogo de RPG em texto com orientação a objetos. Participei do desenvolvimento do código.</p><div class="tags"><span class="tag">Java</span><span class="tag">POO</span></div><a class="link" href="https://github.com/JoaoBueno11-de/RPGTextoAPS">Ver no GitHub →</a></div>
+<div class="card"><h3>Score Ambiental</h3><p>Trabalho em grupo da faculdade: aplicação que pontua hábitos de saúde e sustentabilidade, com gamificação.</p><div class="tags"><span class="tag">Python</span></div><a class="link" href="https://github.com/JoaoBueno11-de/APS-python-final">Ver no GitHub →</a></div>
+<div class="card"><h3>Este site</h3><p>Portfólio feito em HTML e CSS puros, responsivo e publicado de graça no GitHub Pages.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+</div>
+<p class="note">Os trabalhos de faculdade foram feitos em grupo com colegas da UNIP.</p>
+</div>
+</section>
+
+<section id="experiencia">
+<div class="wrap">
+<h2>Experiência</h2>
+<div class="grid">
+<div class="card"><h3>Técnico de Informática e Eletrônica</h3><p>OKÊ Solução em Gestão de Pessoas · set–nov 2026. Preparação de 25 a 35 notebooks e desktops por dia, imagens Windows e Linux, diagnóstico de hardware e suporte remoto.</p></div>
+<div class="card"><h3>Redes e NOC</h3><p>Telium Networks · jul 2021–out 2022. Monitoramento de redes e links dedicados, tratamento de incidentes e chamados, equipamentos Cisco, Juniper, Huawei e MikroTik.</p></div>
+<div class="card"><h3>Formação</h3><p>Ciência da Computação na UNIP (em andamento, conclusão em 2028). Técnico em Redes de Computadores pela FIEB (2022). Certificações Cisco CCNA.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="wrap">
+<h2>Contato</h2>
+<p class="lead">Precisa de um site simples ou de ajuda com rede e computadores? Me chame:</p>
+<div class="btns">
+<a class="btn main" href="mailto:joaoemanuelbueno11@gmail.com">E-mail</a>
+<a class="btn" href="https://www.linkedin.com/in/jo%C3%A3o-emanuel-bueno-8b49b7216">LinkedIn</a>
+<a class="btn" href="https://github.com/JoaoBueno11-de">GitHub</a>
+</div>
+</div>
+</section>
+
+<footer><div class="wrap">© 2026 João Emanuel Bueno · São Paulo, SP</div></footer>
+</body>
+</html>
